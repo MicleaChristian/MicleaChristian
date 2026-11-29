@@ -1,4 +1,5 @@
 - 👋 Hi, I’m @MicleaChristian
+- 💻 Software Engineer
 - 📫 How to reach me : christian.miclea@hotmail.com
 
 <!---
